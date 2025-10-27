@@ -13,4 +13,3 @@ To serve test report on local machine make sure you have run tests using `mvn cl
 ```  
 allure serve allure-results 
 ```
-
